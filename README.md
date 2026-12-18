@@ -37,7 +37,7 @@ _Hier Screenshots einfügen, zum Beispiel `screenshots/reservierungen.png`, `scr
 Voraussetzung: [Flutter](https://docs.flutter.dev/get-started/install) ist installiert.
 
 ```bash
-git clone https://github.com/Rayane930/restaurant-manager.git
+git clone https://github.com/Rayane930/restaurant_manager.git
 cd restaurant-manager
 flutter create .      # erzeugt die Ordner android/, ios/, web/ (einmalig)
 flutter pub get
